@@ -1,0 +1,92 @@
+@import url('https://fonts.google.com/specimen/Figtree');
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: hsl(47, 88%, 63%);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: hsl(0, 0%, 42%);
+  font-family: "Figtree";
+}
+
+/*blog-card*/
+#blog-card {
+  background-color: hsl(0, 0%, 100%);
+  width: 90%;
+  max-width: 400px;
+  border: 2px solid black;
+  border-radius: 1.2rem;
+  padding: 1.6rem;
+  box-shadow: 9px 9px 2px black;
+}
+/*image*/
+svg {
+  border-radius: 1rem;
+  margin-bottom: 1.6rem;
+}
+/*Button*/
+#learning-btn {
+  border: none;
+  border-radius: 5px;
+  padding: 7px 14px;
+  background-color: hsl(47, 88%, 63%);
+  color: hsl(0, 0%, 7%);
+  font-weight: 900;
+  margin-bottom: 0.1rem;
+}
+#learning-btn:active{
+  background-color: hsl(40, 100%, 40%);
+}
+#learning-btn:hover {
+    background-color: hsl(40, 100%, 40%);
+}
+/*date of published*/
+#date-of-publish {
+  font-size: 0.8rem;
+  color: hsl(0, 0%, 7%);
+  font-weight: 700;
+  margin-bottom: 1.3rem;
+}
+
+/*heading*/
+#heading {
+  color: hsl(0, 0%, 7%);
+  font-size: 1.3rem;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+}
+#heading:hover {
+  color: hsl(47, 88%, 63%);
+}
+/*paragraph followed by the heading*/
+#heading + p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-weight: 500;
+  margin-bottom: 1.8rem;
+
+}
+
+/*author img*/
+#author-img {
+  width: 40px;
+  margin-bottom: 0;
+}
+/*author name*/
+#author{
+  display: inline-block;
+  position: relative;
+  left: 10px;
+  bottom: 15px;
+  font-size: 0.9rem;
+  font-weight: 900;
+  color: hsl(0, 0%, 7%);
+  margin-bottom: 0;
+}
